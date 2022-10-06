@@ -6,7 +6,7 @@ There are two official clients for OpenBullet 2, choose the one that better suit
 This is a cross-platform web-based client that can be configured to be accessed remotely. It is also mobile-friendly.
 ![image](https://user-images.githubusercontent.com/7843719/194433429-3fde5144-bbac-4715-b73c-0ac1e19eafc9.png)
 
-# Running a precompiled build
+## Running a precompiled build
 If you don’t want to mess with docker and don’t want to compile your own build, you can use the latest automatically compiled build available on GitHub. First of all visit [this page](https://github.com/openbullet/OpenBullet2/releases/latest) and download the OpenBullet2.zip file (do not select the source code option). Once you downloaded it, unzip it to a folder of your choice. Now it’s time to install the [asp.net core runtime](https://dotnet.microsoft.com/download/dotnet/6.0). You can find instructions on how to install it on your system at the link provided. When you’re done, you can test if it got installed properly by opening a command prompt and typing `dotnet --version`, which should output a version number like `6.0` or above.
 
 Navigate to the folder where the file OpenBullet2.dll is located (the one you just unzipped) and launch it by using the following command:
@@ -15,7 +15,7 @@ dotnet ./OpenBullet2.dll
 ```
 If you’re on Windows 64 bit, you can double click on OpenBullet2.exe instead to achieve the same result (on Windows 32 bit you need to use the terminal command above). You should now be able to navigate to `http://localhost:5000` on your browser in order to see the OpenBullet 2 setup screen.
 
-# Using docker
+## Using docker
 Install docker from [Get Docker | Docker Documentation](https://docs.docker.com/get-docker/)
 Create a folder (e.g., on windows you can create C:/OB2/UserData) where your settings will be stored, and then run 
 ```
@@ -28,7 +28,7 @@ Let’s break down the docker command:
 * `-v C:/OB2/UserData/:/app/UserData/` will map the `C:/OB2/UserData` directory on your system to the `/app/UserData` directory inside the container so that even if you switch container in the future (e.g., to update your OB2 instance) you won’t lose your settings
 * `-it` will start an interactive shell that lets you see the output of the OB2 webserver for debugging purposes. You can remove this if you don’t care about it.
 
-# Compiling your own build
+## Compiling your own build
 1. Install git from [Git - Downloads](https://git-scm.com/downloads).
 2. Install the .NET 6 SDK (not runtime) from [Download .NET 6.0 (Linux, macOS, and Windows)](https://dotnet.microsoft.com/download/dotnet/6.0)
 3. Open your favorite terminal (or git bash) and run `git clone https://github.com/openbullet/OpenBullet2/`
